@@ -151,12 +151,12 @@ The most up-to-date roadmap can be found in the [Milestones](https://github.com/
 
 Current plans for development:
 
-- Fully implement datatypes to allow for auto-formatting and colouring based on predicates
+-[ ] Fully implement datatypes to allow for auto-formatting and colouring based on predicates
   - This will involve the development of custom datatypes.
-- Update the wiki
+-[x] Update the wiki
 
-- Implement a full menu bar at the top of the window
+-[ ] Implement a full menu bar at the top of the window
 
-- Implement storable settings and configs
+-[x] Implement storable settings and configs
 
-- Implement a system to allow for multiple opinions on issues, all of which can be given different weightings
+-[ ] Implement a system to allow for multiple opinions on issues, all of which can be given different weightings
